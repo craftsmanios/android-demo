@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Simple Forms</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<body>
+
+<a href="about:blank">About:Blank</a>
+<br>
+<a href="About:blank">About:Blank</a>
+<br>
+<a href="aBout:blank">About:Blank</a>
+<br>
+
+<strong>Buttons</strong><br><br>
+<input type="button" value="button" />
+<input type="submit" value="submit" />
+<br>disabled<br>
+<input type="button" value="button" disabled="disabled" />
+<input type="submit" value="submit" disabled="disabled" />
+<br><br>
+
+<strong>Checkboxes</strong><br><br>
+<input type="checkbox" name="checkset1" value="1" />enabled unchecked<br>
+<input type="checkbox" name="checkset1" value="2" disabled="disabled"/>disabled unchecked<br>
+<input type="checkbox" name="checkset1" value="3" checked="checked"/>enabled checked<br>
+<input type="checkbox" name="checkset1" value="4"  checked="checked" disabled="disabled"/>disabled checked<br>
+
+<br><br>
+<strong>Radio Buttons</strong><br><br>
+enabled<br>
+<input type="radio" name="radioset1" value="1" checked="checked" />checked
+<input type="radio" name="radioset1" value="2" />unchecked
+<br><br>
+disabled<br>
+<input type="radio" name="radioset2" value="1" disabled="disabled" checked="checked"/>checked
+<input type="radio" name="radioset2" value="2" disabled="disabled" />unchecked
+
+<br><br><strong>Menus</strong><br><br>
+<select name="menuOne">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</select>
+<br><br>
+<select name="menuTwo">
+<optgroup label="submenuOne">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</optgroup>
+<optgroup label="submenuTwo">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</optgroup>
+</select>
+<br><br>
+<select multiple="multiple" name="menuThree" height="10">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</select>
+<br><br>
+<select size="5" name="menuFour" height="10">
+<optgroup label="submenuOne">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</optgroup>
+<optgroup label="submenuTwo">
+<option value="1">One</option>
+<option value="2">Two</option>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</optgroup>
+<option value="3">Three</option>
+<option value="4">Four</option>
+<option value="5">Five</option>
+</select>
+
+
+<br><br><strong>Text Areas</strong><br><br> 	
+empty:<br>
+<input type="text" name="text1" size="25" VALUE="">
+<br>password:
+<input type="password" name="text2" size="25" VALUE="">
+<br><br>with default text:<br>
+<input type="text" name="test" size="25" value="Default text">
+<br><br>larger area:<br>
+<textarea name="Text_Box" COLS="25" ROWS="4" VALUE=""></TEXTAREA>
+<br><br>larger area with default text:<br>
+<textarea name="Text_Box" COLS="25" ROWS="4" VALUE="">Default Text Default Text Default Text Default Text 
+Default Text Default Text Default Text Default Text Default Text Default Text Default Text 
+Default Text Default Text Default Text Default Text Default Text Default Text Default Text</TEXTAREA>
+</body>
+</html>

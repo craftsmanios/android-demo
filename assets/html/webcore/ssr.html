@@ -1,0 +1,71 @@
+<html>
+<head>
+<title>Small Screen Rendering</title>
+</head>
+
+<body bgcolor="#ffffffff">
+<h3>Small Screen Rendering</h3>
+
+<ol>
+	<li> <a href="#table_unroll"> table unrolling </a> </li>
+	<li> <a href="#css_whacking"> css whacking </a> </li>
+</ol>
+
+<h3><a name="table_unroll">Table Unroll</a></h3>
+<p>
+Here is an example of how table can be unrolled.<br><br>
+</p>
+
+Original table:
+<table border="1">
+  <tr><td>
+Row 1, Col 1: The brown fox jumped over the river.  
+  </td>
+  <td>
+Row 1, Col 2: The big bad wolf tried to eat three little pigs.
+  </td></tr>
+
+  <tr><td>
+Row 2, Col 1: The cat is out of the bag.
+  </td>
+  <td>
+Row 2, Col 2: The hare and the tortoise had a race. The hare fell asleep, and the tortoise won.
+  </td></tr>
+</table>
+<br>
+
+<p>
+In the Mozilla browser, this table can be unrolled by placing style="display:block" on 
+the <b>TD</b> elements. However, this technique doesn't seem to work in the WebKit browser.
+</p>
+<table border="1">
+  <tr><td style="display:block">
+Row 1, Col 1: The brown fox jumped over the river.  
+  </td>
+  <td style="display:block">
+Row 1, Col 2: The big bad wolf tried to eat three little pigs.
+  </td></tr>
+
+  <tr><td style="display:block">
+Row 2, Col 1: The cat is out of the bag.
+  </td>
+  <td style="display:block">
+Row 2, Col 2: The hare and the tortoise had a race. The hare fell asleep, and the tortoise won.
+  </td></tr>
+</table>
+
+<br><br>
+
+<h3><a name="css_whacking">CSS Whacking</a></h3>
+<p>
+To be written...
+</p>
+
+<hr>
+
+<p>
+Back to <a href="index.html"> webcore page </a><br>
+Back to <a href="file:///android_asset/html/home.html"> home page </a>
+</p>
+
+</body>

@@ -1,0 +1,102 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+        <title>Home</title>
+        <link rel="icon" href="googlefavicon.png" />
+        <style type="text/css">
+body {
+    font-size: 12px;
+}
+.selected {
+    background-color: yellow;
+}
+a {
+    text-decoration: none;
+}
+        </style>
+        <script type="text/javascript">
+var actions = {
+    'search':'http://www.google.com/m/search',
+    'images':'http://www.google.com/m/search',
+    'local':'http://www.google.com/m/search',
+    'news':'http://news.google.com/nwshp',
+    'maps':'http://maps.google.com/maps'
+}
+var oldSelected;
+function init()
+{
+    oldSelected = document.getElementById('search');
+    document.forms['main'].elements['q'].focus();
+}
+function changeSearch(x)
+{
+    document.forms['main'].action = actions[x];
+    document.forms['main'].elements['site'].value = x;
+    if (document.forms['main'].elements['q'].value != '') {
+        document.forms['main'].submit();
+    } else {
+        var newSelected = document.getElementById(x)
+        oldSelected.setAttribute('class','tab');
+        newSelected.setAttribute('class','tab selected');
+        oldSelected = newSelected;
+    }
+}
+        </script>
+    </head>
+
+    <body style="margin:0px" onload="init()">
+        <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+                <td align="center" style="padding:0px" colspan="3"><img src="googleHome.png" width="220" height="86"/></td>
+            </tr>
+            <tr>
+                <td align="center" colspan="3">
+                    <table border="0" cellspacing="0" cellpadding="3">
+                    <tr>
+                        <td align="center" class="tab selected" id="search">
+                            <a href="javascript:changeSearch('search')">Web</a>
+                        </td>
+                        <td align="center" class="tab" id="images">
+                            <a href="javascript:changeSearch('images')">Images</a>
+                        </td>
+                        <td align="center" class="tab" id="local">
+                            <a href="javascript:changeSearch('local')">Local</a>
+                        </td>
+                        <td align="center" class="tab" id="news">
+                            <a href="javascript:changeSearch('news')">News</a>
+                        </td>
+                        <td align="center" class="tab" id="maps">
+                            <a href="javascript:changeSearch('maps')">Maps</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="5" style="padding:0px">
+                            <form id="main" method="GET" action="http://www.google.com/m/search">
+                                <input type="hidden" name="mrestrict" value="xhtmlonly"/>                                
+                                <input type="hidden" name="site" value="search"/>
+                                <input TYPE="text" name="q" size="30" maxlength="150" value=""/> 
+                            </form>
+                        </td>
+                    </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr align="center">
+                <td ><a href="http://www.google.com">Google</a></td>
+                <td ><a href="http://www.cnn.com">CNN</a></td>
+                <td ><a href="listOfTests.html">tests</a></td>
+            </tr>
+            <tr align="center">
+                <td ><a href="http://www.google.com/m">Google Mobile</a></td>
+                <td ><a href="http://www.nytimes.com/">Times</a></td>
+                <td ><a href="http://stanford.edu/">Stanford</a></td>
+            </tr>
+            <tr align="center">
+                <td ><a href="http://news.google.com">News</a></td>
+                <td><a href="http://www.yahoo.com/">Yahoo</a></td>
+                <td><a href="http://www.berkeley.edu/">Berkeley</a></td>
+            </tr>
+        </table>
+    </body>
+</html>

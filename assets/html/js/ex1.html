@@ -1,0 +1,38 @@
+<html>
+<head> 
+<title> JavaScript Example 1 </title>
+
+<script>
+var sum=0;
+
+function adder(inc)
+{
+  sum += inc;
+}
+
+function getSum()
+{
+  return sum;
+}
+
+function showSum()
+{
+  alert("sum = " + sum);
+}
+
+</script>
+</head>
+
+<body onload="showSum()">
+
+sum=0;
+
+<script>
+  document.write("set sum = " + getSum() + "<br>");
+  adder(20);
+  document.write("sum+=20, sum=" + getSum() + "<br>");
+  adder(30);
+  document.write("sum+=30, sum=" + getSum() + "<br>");
+</script>
+
+</body>

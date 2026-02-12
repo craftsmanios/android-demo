@@ -1,0 +1,48 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+        <title>Spinny</title>
+       <script type="text/javascript">
+
+var spawn = true;
+var angle = 0;
+var img = new Image();
+
+function draw()
+{
+    var canvas = document.getElementById('canvas');
+	var context = canvas.getContext('2d');
+    
+    context.clearRect(0, 0, 1000, 1000);
+    context.save();
+    context.translate(60, 60);
+    context.rotate(angle);
+    context.translate(-60, -60);
+    context.fillStyle = '#FF0000';
+    context.strokeStyle = 'rgba(0, 255, 0, 0.5)';
+    context.lineWidth = 8;
+    context.fillRect(10, 10, 100, 100);
+    context.strokeRect(10, 10, 100, 100);
+    context.restore();
+    
+    angle += 5 * 3.1415926 / 180;
+
+    img.src = 'googleHome.png';
+    context.save();
+    context.scale(0.3, 0.3);
+    context.drawImage(img, 90, 80);
+    context.restore();
+
+    if (spawn) {
+        setInterval(draw, 50);
+        spawn = false;
+    }
+}
+        </script>
+    </head>
+
+    <body onload="draw()">
+        <canvas width="150" height="150" id="canvas" />
+    </body>
+</html>
